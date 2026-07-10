@@ -13,3 +13,4 @@ def load_numbers4(path):
         .astype(str)
         .str.zfill(4)
     )
+    return df
